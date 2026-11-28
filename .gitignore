@@ -1,0 +1,15 @@
+# Raw Olist source data
+data/*.csv
+
+# Visual Studio / SSIS generated files
+[Bb]in/
+[Oo]bj/
+*.dtproj.user
+*.dtproj.vspscc
+*.suo
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
